@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/OpenInf-AI/OpenInf-AI/banner.png" alt="OpenInf Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/OpenInf-AI/OpenInf-AI/main/banner.png" alt="OpenInf Banner" width="100%" />
   
   <h1>Fuck you.</h1>
   <p><b>Systems Architect & Senior Rust Engineer</b></p>
