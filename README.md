@@ -16,19 +16,6 @@
 
 I am a systems-level developer specializing in **high-concurrency architectures**, **headless browser orchestration**, and **anti-bot evasion techniques**. 
 
-I build tools that bypass the noise. I don't write "apps"; I write engines. Currently, I am focused on the intersection of AI LLMs, proxy networks, and zero-cost automation.
+I am focused on the intersection of AI LLMs, proxy networks, and zero-cost automation.
 
 I am the lead architect behind **[OpenInf AI](https://github.com/OpenInf-AI/OpenInf-AI)** (The God-Mode Gateway) — a stateful multi-account orchestration engine designed to provide unlimited, seamless AI access for $0.00.
-
----
-
-### ⚙️ Tech Stack & Arsenal
-
-```rust
-struct Developer {
-    languages: vec!["Rust", "Python", "TypeScript", "Bash"],
-    rust_ecosystem: vec!["Tokio", "Rayon", "Serde", "Clap", "Ratatui"],
-    automation: vec!["Playwright", "Puppeteer", "Headless Chromium"],
-    infrastructure: vec!["Supabase", "PostgreSQL", "Redis", "SQLite"],
-    networking: vec!["Proxy Scraping", "Sticky Sessions", "TLS Fingerprinting"],
-}
